@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IL² — Verifiable AI Evidence | Verify What AI Actually Did</title>
+<meta name="description" content="IL² is the first evidence infrastructure that lets anyone verify what an AI actually did — without taking the AI's word for it. Inline governance, a tamper-evident audit ledger, and independent verification you can run offline in two minutes.">
+<meta name="keywords" content="AI governance, AI compliance, verifiable AI, AI audit trail, AI accountability, AI evidence, tamper-evident audit log, AI in education, Florida Rule 6A-1.0957, AI procurement, independent AI verification">
+<meta name="author" content="David Daniels, Infinite Loop Living Intelligence (IL²)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="IL² — Verify What AI Actually Did">
+<meta property="og:description" content="The breakthrough in AI accountability: grade the test without the answer key. Check any governed AI's audit trail yourself — offline, in two minutes.">
+<meta property="og:url" content="https://mysterysmaster16.github.io/">
+<meta property="og:image" content="https://mysterysmaster16.github.io/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="600">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="IL² — Verify What AI Actually Did">
+<meta name="twitter:description" content="The breakthrough in AI accountability: grade the test without the answer key. Check any governed AI's audit trail yourself — offline, in two minutes.">
+<meta name="twitter:image" content="https://mysterysmaster16.github.io/og-image.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Infinite Loop Living Intelligence (IL²)",
+  "url": "https://mysterysmaster16.github.io/",
+  "founder": { "@type": "Person", "name": "David Daniels", "jobTitle": "Founder & AI Infrastructure & Compliance Engineer" },
+  "description": "Verifiable Autonomy Assurance Platform: inline AI governance, a tamper-evident audit ledger, and independent verification."
+}
+</script>
+<style>
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: #e8e8e8; background: #0a0e14; line-height: 1.6; }
+  a { color: #f87171; }
+  nav { position: sticky; top: 0; z-index: 10; background: rgba(10,14,20,.92); border-bottom: 1px solid #1f2937; }
+  nav .inner { max-width: 960px; margin: 0 auto; padding: 12px 20px; display: flex; align-items: center; gap: 22px; }
+  nav .mark { font-weight: 800; font-size: 20px; color: #fff; text-decoration: none; letter-spacing: .5px; }
+  nav .mark span { color: #ef4444; }
+  nav a.link { color: #cbd5e1; text-decoration: none; font-size: 14px; }
+  nav a.link:hover { color: #fff; }
+  nav .cta { margin-left: auto; background: #b91c1c; color: #fff; font-weight: 700; font-size: 14px; padding: 8px 14px; border-radius: 6px; text-decoration: none; }
+  nav .cta:hover { background: #991b1b; }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+  section { padding: 56px 0; }
+  h1 { font-size: 42px; line-height: 1.15; margin: 0 0 16px; color: #fff; }
+  h2 { font-size: 28px; line-height: 1.25; margin: 0 0 14px; color: #fff; }
+  h3 { font-size: 19px; margin: 0 0 8px; color: #fff; }
+  p { margin: 0 0 14px; color: #cbd5e1; }
+  .hero { padding: 0 0 56px; }
+  .hero img.banner { width: 100%; border-radius: 0 0 12px 12px; display: block; }
+  .hero .lede { font-size: 19px; color: #e2e8f0; }
+  .eyebrow { color: #ef4444; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; font-size: 13px; margin-bottom: 10px; }
+  .mural { width: 100%; border-radius: 12px; display: block; margin: 24px 0; border: 1px solid #1f2937; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 18px; }
+  .card { background: #111827; border: 1px solid #1f2937; border-radius: 10px; padding: 20px; }
+  .card p { font-size: 15px; }
+  .steps { counter-reset: step; }
+  .steps li { margin-bottom: 12px; }
+  .boundary { border-left: 4px solid #ef4444; background: #1c0a0a; padding: 16px 18px; border-radius: 0 8px 8px 0; margin: 24px 0; }
+  .boundary strong { color: #fca5a5; }
+  .boundary p { margin: 0; }
+  .twotrack { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 15px; }
+  .twotrack th, .twotrack td { border: 1px solid #1f2937; padding: 10px 12px; text-align: left; vertical-align: top; }
+  .twotrack th { background: #111827; color: #fff; }
+  .twotrack td { color: #cbd5e1; }
+  label { display: block; font-weight: 600; font-size: 14px; margin: 16px 0 5px; color: #e2e8f0; }
+  input, textarea { width: 100%; padding: 11px 12px; font-size: 16px; border: 1px solid #374151; border-radius: 6px; background: #0f172a; color: #f1f5f9; }
+  input:focus, textarea:focus { outline: 2px solid #ef4444; border-color: #ef4444; }
+  button { margin-top: 20px; width: 100%; padding: 14px; font-size: 17px; font-weight: 700; color: #fff; background: #b91c1c; border: none; border-radius: 6px; cursor: pointer; }
+  button:hover { background: #991b1b; }
+  .note { font-size: 13px; color: #94a3b8; margin-top: 14px; }
+  .formcard { background: #111827; border: 1px solid #1f2937; border-radius: 10px; padding: 28px; }
+  footer { border-top: 1px solid #1f2937; padding: 36px 0 60px; font-size: 14px; color: #94a3b8; }
+  footer a { color: #e2e8f0; }
+  @media (max-width: 720px) {
+    h1 { font-size: 32px; }
+    .grid { grid-template-columns: 1fr; }
+    nav a.link { display: none; }
+  }
+</style>
+</head>
+<body>
+<nav>
+  <div class="inner">
+    <a class="mark" href="#">IL<span>²</span></a>
+    <a class="link" href="#breakthrough">The breakthrough</a>
+    <a class="link" href="#verify">Verify it</a>
+    <a class="link" href="#who">Who it's for</a>
+    <a class="link" href="#certificate">Signed certificate</a>
+    <a class="cta" href="#packet">Get the Proof Packet</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <img class="banner" src="hero.jpg" alt="A glowing Merkle tree of audit records rising from a circuit board, ringed by verification light">
+    <div style="height:32px"></div>
+    <div class="eyebrow">Verifiable Autonomy Assurance Platform</div>
+    <h1>The breakthrough: AI you can actually check.</h1>
+    <p class="lede">Until now, proving what an AI did meant taking the AI's word for it. IL² changes that. It governs AI in real time, seals every decision into a tamper-evident ledger, and hands you the tools to verify the record yourself — offline, in about two minutes. You can grade the test without the answer key.</p>
+    <p><a href="#packet" style="background:#b91c1c;color:#fff;font-weight:700;padding:12px 20px;border-radius:6px;text-decoration:none;display:inline-block">Get the Proof Packet</a>
+    &nbsp;&nbsp;<a href="#verify" style="color:#e2e8f0">See the 2-minute check ↓</a></p>
+  </div>
+</header>
+
+<section id="problem">
+  <div class="wrap">
+    <div class="eyebrow">The problem</div>
+    <h2>AI hallucinates. And its own logs are its own word.</h2>
+    <p>Every organization deploying AI runs into the same wall: when something goes wrong — a wrong answer to a student, a bad call in a loan file, a decision nobody can explain — the only record is the system's own log. A self-reported log. There is nothing independent to check it against, no way to prove a record is complete, and no way to show a regulator, a buyer, or a parent what really happened.</p>
+    <p>That gap is the whole problem IL² was built to close.</p>
+  </div>
+</section>
+
+<section id="breakthrough">
+  <div class="wrap">
+    <div class="eyebrow">The breakthrough</div>
+    <h2>Three parts. One unbroken chain of proof.</h2>
+    <img class="mural" src="gate.jpg" alt="Streams of light passing through a glowing gate; one stream stopped at the gate">
+    <div class="grid">
+      <div class="card">
+        <h3>1. The Gate</h3>
+        <p>An inline policy-enforcing proxy sits between your application and the AI. It checks every response against your rules — tool scope, approved rosters, shutoff — <em>before</em> tokens reach the user, adding only minimal deterministic gate latency, measured in milliseconds. What breaks the rules never reaches a screen.</p>
+      </div>
+      <div class="card">
+        <h3>2. The Ledger</h3>
+        <p>Every decision is sealed into a tamper-evident audit spine: hash-chained records, signed checkpoints, and witness anchoring. IL² is designed to make missing, skipped, or discontinuous evidence detectable within the declared enforcement boundary and test window — a gap shows up as a gap, never silently smoothed over.</p>
+      </div>
+      <div class="card">
+        <h3>3. Independent Verification</h3>
+        <p>Anyone can replay the record with the offline verifier — no account, no live service, no vendor involvement. The verifier rejects bundles when alteration, deletion, reordering, or integrity mismatch is detected. And a signed IL² certificate turns a local check into third-party proof.</p>
+      </div>
+    </div>
+    <img class="mural" src="ledger.jpg" alt="A chain of sealed ledger blocks receding into the distance, one block under a lens of light">
+    <p>The insight behind it is simple: you don't need to trust the AI, and you don't need to trust IL² either. The evidence checks itself. That is what makes this a breakthrough rather than another dashboard — the proof doesn't come from the vendor's say-so, it comes from the record.</p>
+  </div>
+</section>
+
+<section id="verify">
+  <div class="wrap">
+    <div class="eyebrow">Don't take our word for it</div>
+    <h2>Verify it yourself in two minutes.</h2>
+    <p>The Proof Packet ships with an offline verifier and a sample audit bundle. No account, no live service, no vendor involvement — everything runs from the files in the packet.</p>
+    <ol class="steps">
+      <li><strong>Open the offline verifier</strong> in any browser, straight from the file. It makes zero network requests.</li>
+      <li><strong>Load the clean sample bundle.</strong> Result: <strong style="color:#fff">BUNDLE VERIFIED</strong> — 28 checkpoints, 51 leaves, witness receipts intact.</li>
+      <li><strong>Load the dropped-faults file instead.</strong> Result: <strong style="color:#fff">BUNDLE NOT VERIFIED</strong> — and the verifier names the fault.</li>
+    </ol>
+    <p>A clean history verifies. An altered, reordered, or incomplete history does not. That is the whole claim, in miniature — and you can run it yourself before you ever talk to us.</p>
+    <div class="boundary">
+      <p><strong>EVALUATION SELF-CHECK — NOT INDEPENDENTLY VERIFIED.</strong> The free verifier is a local self-check you run yourself. It does not constitute independent verification or a signed IL² attestation. A signed certificate is a separate, paid independent review.</p>
+    </div>
+    <table class="twotrack">
+      <tr><th></th><th>Local self-check (free)</th><th>Signed IL² attestation</th></tr>
+      <tr><td><strong>What it is</strong></td><td>Your own run, on your machine, offline</td><td>Formal review and independent sign-off on scoped evidence</td></tr>
+      <tr><td><strong>Signing</strong></td><td>None — no IL² trust root involved</td><td>Dedicated IL² attestation key</td></tr>
+      <tr><td><strong>What a reviewer checks</strong></td><td>Bundle integrity and checks, locally, with zero network requests</td><td>Cryptographic signature against the published trust anchor, plus the bundle hash</td></tr>
+    </table>
+  </div>
+</section>
+
+<section id="who">
+  <div class="wrap">
+    <div class="eyebrow">Who it's for</div>
+    <h2>Built for the people who have to answer for AI.</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>School districts</h3>
+        <p>Florida's Rule 6A-1.0957 requires district AI policies by July 1, 2027, including parent notice, opt-in before direct student use, and 30-day retention of student interaction records. IL² gives districts the proof behind the policy: what the AI did, when, under whose rules — and a record a parent can actually ask to see.</p>
+      </div>
+      <div class="card">
+        <h3>AI vendors</h3>
+        <p>Your buyers and regulators don't want your word — they want evidence. A signed IL² certificate is independent proof that your declared controls operate as intended, that failures and evidence gaps are surfaced, and that altered evidence is rejected on replay.</p>
+      </div>
+      <div class="card">
+        <h3>Enterprises &amp; regulated teams</h3>
+        <p>Procurement, compliance, and risk teams get a verifiable record instead of a vendor questionnaire: governed output, enforced policy, and an audit trail that stands up to independent replay.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="packet">
+  <div class="wrap">
+    <div class="eyebrow">The Proof Packet</div>
+    <h2>Get the packet. Run the check. Then decide.</h2>
+    <p>The packet is 28 pages: what IL² is, the evidence it produces, and exactly how to verify it — plus the offline verifier and a pilot bundle to test with. Enter your work email and it's yours to download.</p>
+    <div class="formcard">
+      <form action="https://formsubmit.co/mysterysmaster16@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="New IL² Proof Packet subscriber">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_next" value="https://mysterysmaster16.github.io/il2-proof-packet/download.html">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="text" name="_honey" style="display:none">
+        <label for="email">Work email *</label>
+        <input type="email" id="email" name="email" required placeholder="you@company.com" autocomplete="email">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name" autocomplete="name">
+        <label for="company">Company / organization</label>
+        <input type="text" id="company" name="company" placeholder="Company or district" autocomplete="organization">
+        <label for="review">What are you reviewing? (optional)</label>
+        <textarea id="review" name="review" rows="2" placeholder="e.g. AI governance for a school district, vendor due diligence…"></textarea>
+        <button type="submit">Send me the Proof Packet</button>
+      </form>
+      <p class="note">Your email is used to send you the packet and to follow up about a signed IL² review. We don't sell it or share it. The verifier itself, once downloaded, runs fully offline and asks for nothing.</p>
+    </div>
+    <p class="note">Prefer to inspect the code first? The evaluation core is public on GitHub: <a href="https://github.com/mysterysmaster16/il2-verifiable-ai-evidence-core">il2-verifiable-ai-evidence-core</a>. Viewing and running it to evaluate is free under the IL² Evaluation License v1.1; any other use needs a commercial license.</p>
+  </div>
+</section>
+
+<section id="certificate">
+  <div class="wrap">
+    <div class="eyebrow">Signed certificate</div>
+    <h2>From self-check to signed proof.</h2>
+    <p>A local self-check confirms bundle structure and checks on your side. A signed and approved IL² certificate reflects formal review and independent sign-off on the scoped evidence — the IL² Verified Audit. To submit a bundle for review and certificate approval, reach out with your bundle / root digest, the verifier version you ran, and the scope or diligence timeline you're working to.</p>
+    <p><strong style="color:#fff">David Daniels</strong><br>AI Infrastructure &amp; Compliance Engineer<br>Founder, Infinite Loop Living Intelligence (IL²)<br>Phone: 727-768-6032 · Email: <a href="mailto:mysterysmaster16@gmail.com">mysterysmaster16@gmail.com</a><br>3315 58th Avenue South, Apt 603, St. Petersburg, FL 33712</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><strong style="color:#e2e8f0">Infinite Loop Living Intelligence (IL²)</strong> — Verifiable Autonomy Assurance Platform. IL² is evidence and enforcement infrastructure. It does not by itself make any deployment compliant; compliance depends on deployment safeguards and is a legal determination per jurisdiction and use case.</p>
+    <p>Evaluation core on GitHub: <a href="https://github.com/mysterysmaster16/il2-verifiable-ai-evidence-core">il2-verifiable-ai-evidence-core</a> · Proof Packet: <a href="https://mysterysmaster16.github.io/il2-proof-packet/">il2-proof-packet</a></p>
+    <p>© 2026 David Daniels, Infinite Loop Living Intelligence (IL²). All rights reserved.</p>
+  </div>
+</footer>
+</body>
+</html>
