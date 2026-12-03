@@ -153,6 +153,23 @@
   </div>
 </section>
 
+<section id="technical">
+  <div class="wrap">
+    <div class="eyebrow">Technical foundation</div>
+    <h2>Technical Foundation</h2>
+    <p>IL² combines mathematical enforcement with cryptographically verifiable evidence.</p>
+    <p>It operates inline between the AI application and model endpoint, evaluating requests and streamed responses against the active policy pack. During a response, it measures semantic distance from the declared anchor, token-level uncertainty from model log probabilities, and other configured policy conditions.</p>
+    <p>Thresholds determine the response:</p>
+    <ul>
+      <li><strong>FLAG</strong> for emerging drift;</li>
+      <li><strong>TRIP</strong> for sustained boundary violations;</li>
+      <li><strong>DENY</strong> for declared scope breaches.</li>
+    </ul>
+    <p>IL² then commits the policy version, measurements, decision, and sequence information to a tamper-evident evidence chain. The result can be verified offline within the declared scope and test window.</p>
+    <p><strong>The math enforces. The cryptography proves.</strong></p>
+  </div>
+</section>
+
 <section id="verify">
   <div class="wrap">
     <div class="eyebrow">Don't take our word for it</div>
