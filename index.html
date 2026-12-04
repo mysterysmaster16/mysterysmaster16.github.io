@@ -237,9 +237,13 @@
         <input type="text" id="company" name="company" placeholder="Company or district" autocomplete="organization">
         <label for="review">What are you reviewing? (optional)</label>
         <textarea id="review" name="review" rows="2" placeholder="e.g. AI governance for a school district, vendor due diligence…"></textarea>
+        <label for="callback-phone">Phone number to get back to you (optional)</label>
+        <input type="tel" id="callback-phone" name="callback_phone" placeholder="Your mobile number" autocomplete="tel">
+        <label for="callback-time">Best time to reach you (optional)</label>
+        <input type="text" id="callback-time" name="callback_time" placeholder="e.g. weekday mornings, after 2pm ET">
         <button type="submit">Send me the Proof Packet</button>
       </form>
-      <p class="note">Your email is used to send you the packet and to follow up about a signed IL² review. We don't sell it or share it. The verifier itself, once downloaded, runs fully offline and asks for nothing.</p>
+      <p class="note">Your email is used to send you the packet and to follow up about a signed IL² review. We don't sell it or share it. The verifier itself, once downloaded, runs fully offline and asks for nothing. If you leave a phone number, we'll use it only to get back to you.</p>
     </div>
     <p class="note">Prefer to inspect the code first? The evaluation core is public on GitHub: <a href="https://github.com/mysterysmaster16/il2-verifiable-ai-evidence-core">il2-verifiable-ai-evidence-core</a>. Viewing and running it to evaluate is free under the IL² Evaluation License v1.1; any other use needs a commercial license.</p>
   </div>
