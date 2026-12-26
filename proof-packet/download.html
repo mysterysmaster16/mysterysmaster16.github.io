@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your IL² Proof Packet — Download</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: #1a1a1a; background: #f7f7f5; line-height: 1.55; }
+  .wrap { max-width: 640px; margin: 0 auto; padding: 40px 20px 60px; }
+  h1 { font-size: 28px; line-height: 1.2; margin: 0 0 12px; }
+  p { margin: 0 0 14px; }
+  .card { background: #fff; border: 1px solid #ddd; border-radius: 10px; padding: 24px; margin: 24px 0; }
+  .dl { display: block; padding: 14px 16px; margin: 10px 0; background: #b91c1c; color: #fff; font-weight: 700; font-size: 17px; text-align: center; text-decoration: none; border-radius: 6px; }
+  .dl:hover { background: #991b1b; }
+  .dl.secondary { background: #1a1a1a; }
+  .dl.secondary:hover { background: #000; }
+  .hash { font-size: 12px; color: #555; font-family: ui-monospace, Menlo, monospace; word-break: break-all; }
+  .boundary { border-left: 4px solid #b91c1c; background: #fef2f2; padding: 14px 16px; border-radius: 0 6px 6px 0; margin: 20px 0; }
+  .boundary strong { color: #991b1b; }
+  footer { margin-top: 36px; font-size: 14px; color: #555; border-top: 1px solid #ddd; padding-top: 18px; }
+  footer a { color: #1a1a1a; }
+  ol { margin: 0 0 14px; padding-left: 20px; }
+  li { margin-bottom: 8px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>You're in. Here's the packet.</h1>
+  <p>Thanks — your email is on the list, and David can reach you directly about a signed review. Download both files below and keep them together: the packet tells you what to check, the pilot package is what you check it with.</p>
+
+  <div class="card">
+    <a class="dl" href="CISO_Pinellas_Proof_Packet.pdf" download>Download the Proof Packet (PDF, v1.1.8)</a>
+    <p class="hash">SHA-256: c64a0abf6e6b7ad5eb997e1bb243eef6d49910f5bf194f9d9617b976273c2bb3 · 117,192 bytes · 28 pages</p>
+    <a class="dl secondary" href="il2-pilot-package.zip" download>Download the Pilot Package (ZIP)</a>
+    <p class="hash">SHA-256: 47c5464094d1192064a6c09b2cff2c19dd42c8b504472065971bb560cfbf1dca · 276,607 bytes</p>
+  </div>
+
+  <div class="card">
+    <h2 style="margin-top:0">The two-minute check</h2>
+    <ol>
+      <li>Unzip the pilot package and open <strong>verifier/il2_verify_ui.html</strong> in any browser. It makes zero network requests.</li>
+      <li>Load the clean sample bundle (<strong>samples/d4_sample/audit_bundle.zip</strong> with <strong>failures.json</strong>). Result: <strong>BUNDLE VERIFIED</strong>.</li>
+      <li>Load the dropped-faults file instead (<strong>samples/fault_examples/d4_failures_dropped.json</strong>). Result: <strong>BUNDLE NOT VERIFIED</strong> — the verifier names the fault.</li>
+    </ol>
+    <div class="boundary">
+      <strong>EVALUATION SELF-CHECK — NOT INDEPENDENTLY VERIFIED.</strong>
+      This is a local check you run yourself. It does not constitute independent verification or a signed IL² attestation.
+    </div>
+    <p>Want a signed and approved IL² certificate for your bundle, or a guided walkthrough of your results? Contact David Daniels directly — phone 727-768-6032, email <a href="mailto:infinitelooplivingintel@outlook.com">infinitelooplivingintel@outlook.com</a>. When you reach out, include your bundle hash / ID, the verifier version you ran, and what diligence or review you're preparing for.</p>
+  </div>
+
+  <footer>
+    <strong>David Daniels</strong><br>
+    AI Infrastructure &amp; Compliance Engineer<br>
+    Founder, Infinite Loop Living Intelligence (IL²)<br>
+    Phone: 727-768-6032 · Email: <a href="mailto:infinitelooplivingintel@outlook.com">infinitelooplivingintel@outlook.com</a><br>
+    3315 58th Avenue South, Unit 603, St. Petersburg, FL 33712
+  </footer>
+</div>
+</body>
+</html>
